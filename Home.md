@@ -1,4 +1,4 @@
-# Multisensor Architecture for a Intersection Management System
+# Multisensor Architecture for an Intersection Management System
 
 ## Latest version: 1.1 (TODO Download)
 
@@ -6,6 +6,7 @@
 
 ### Revision history
 #### Version 1.1 - 2019-01-24:
+- Updated link for last version downloading
 - Detailed processing levels in JDL model (1.1.1) and detailed categories in
 data fusion architectures (1.1.2)
 - Fixed V2I description in figure 1.6 (1.2.1)
