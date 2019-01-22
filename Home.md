@@ -1,6 +1,8 @@
 # Multisensor Architecture for a Intersection Management System
 
-Latest version: 1.1 (TODO Download)
+## Latest version: 1.1 (TODO Download)
+
+------
 
 ### Revision history
 #### Version 1.1 - 2019-01-24:
